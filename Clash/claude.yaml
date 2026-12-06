@@ -5,3 +5,16 @@
   - DOMAIN-SUFFIX,claudeusercontent.com
   - DOMAIN-KEYWORD,anthropic
   - DOMAIN-KEYWORD,claude
+  - DOMAIN,challenges.cloudflare.com
+  - DOMAIN-SUFFIX,hcaptcha.com
+  - DOMAIN-SUFFIX,statsig.com
+  - DOMAIN-SUFFIX,statsigapi.net
+  - DOMAIN-SUFFIX,sentry.io
+  - DOMAIN-SUFFIX,datadoghq.com
+  - DOMAIN-SUFFIX,segment.io
+  - DOMAIN-SUFFIX,stripe.com
+  - DOMAIN-SUFFIX,stripe.network
+  - DOMAIN-SUFFIX,intercom.io
+  - DOMAIN-SUFFIX,intercomcdn.com
+  - DOMAIN-SUFFIX,workos.com
+  - DOMAIN-SUFFIX,stytch.com
