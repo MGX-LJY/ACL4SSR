@@ -655,3 +655,4 @@ payload:
 - DOMAIN-SUFFIX,cmbchina.com
 - DOMAIN-SUFFIX,95516.com
 - IP-CIDR,38.49.42.15/32,no-resolve
+- IP-CIDR,69.8.129.130/32,no-resolve
